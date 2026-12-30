@@ -1,5 +1,11 @@
 # Assets
 
+Common sources:
+
+- [Moewalls](https://moewalls.com)
+- [Pinterest](https://www.pinterest.com)
+- [Wallhaven](https://wallhaven.cc)
+
 ## Icons
 
 - 512 × 512 px

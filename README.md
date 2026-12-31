@@ -12,6 +12,12 @@ Common sources:
 - PNG
 
 <details>
+  <summary>Closure (Arknights)</summary>
+  <img src="./icons/closure.png" alt="Priestess icon." />
+  <p>Source: <a href="https://www.pixiv.net/en/artworks/89282662">Pixiv</a></p>
+</details>
+
+<details>
   <summary>Priestess (Arknights)</summary>
   <img src="./icons/priestess.png" alt="Priestess icon." />
   <p>Source: <a href="https://www.pixiv.net/en/artworks/137629240">Pixiv</a></p>

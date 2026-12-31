@@ -6,6 +6,13 @@ Common sources:
 - [Pinterest](https://www.pinterest.com)
 - [Wallhaven](https://wallhaven.cc)
 
+## ASCII
+
+<details>
+  <summary>Nix ANSI</summary>
+  <p>Source: <a href="https://github.com/4DBug/nix-ansi/tree/main">GitHub</a></p>
+</details>
+
 ## Icons
 
 - 512 × 512 px

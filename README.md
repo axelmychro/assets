@@ -74,5 +74,11 @@ Common sources:
 <details>
   <summary>Timeless Nascence (Arknights: Endfield)</summary>
   <img src="./wallpapers/timeless_nascence.png" alt="Cyno wallpaper." />
-  <p>Source: <a href="https://moewalls.com/anime/timeless-nascence-cosmos-arknights-endfield-live-wallpaper/">Moewwalls</a></p>
+  <p>Source: <a href="https://moewalls.com/anime/timeless-nascence-cosmos-arknights-endfield-live-wallpaper/">Moewalls</a></p>
+</details>
+
+<details>
+  <summary>Firfly (Honkai: Star Rail)</summary>
+  <img src="./wallpapers/firefly.png" alt="Firefly wallpaper." />
+  <p>Source: <a href="https://moewalls.com/anime/firefly-sunset-city-honkai-star-rail-live-wallpaper/">Moewalls</a></p>
 </details>

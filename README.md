@@ -70,3 +70,9 @@ Common sources:
   <img src="./wallpapers/cyno.png" alt="Cyno wallpaper." />
   <p>Source: <a href="https://www.pixiv.net/en/artworks/111553694">Pixiv</a></p>
 </details>
+
+<details>
+  <summary>Timeless Nascence (Arknights: Endfield)</summary>
+  <img src="./wallpapers/timeless_nascence.png" alt="Cyno wallpaper." />
+  <p>Source: <a href="https://moewalls.com/anime/timeless-nascence-cosmos-arknights-endfield-live-wallpaper/">Moewwalls</a></p>
+</details>
